@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>course registration:</h1>
+    <form action="http://localhost:3321/register" method="POST">
+    <fieldset>
+        <legend>טופס הרשמה:</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+        <label>Email:
+            <input type="email" name="Email">
+        </label><br><br>
+        <label>Age:
+            <input type="number" name="age">
+        </label><br><br>
+        <p>Please select gender:</p>
+        <label>Male:
+            <input type="radio" name="gender" value="male" required>
+        </label><br>
+        <label>Female:
+            <input type="radio" name="gender" value="Female" required>
+        </label><br>
+        <label>Other
+            <input type="radio" name="gender" value="Other" required>
+        </label><br><br>
+        <label for="course">Choose a Courses:</label>
+        <select name="Courses" id="course">
+            <option value="English">English</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Computers">Computers</option>
+        </select>
+        <br><br>
+        <input type="checkbox" name="termsAccepted" required>
+        Do you approve the regulations?<br><br>
+
+        <input type="submit" value="Submit">
+
+        </form>
+
+    </fieldset>
+    <a href=""></a>
+
+</body>
+
+</html>
